@@ -1,0 +1,1 @@
+web: gunicorn portal_core.wsgi --log-file -
